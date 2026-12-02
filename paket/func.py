@@ -1,7 +1,8 @@
 import random
 def create_paket():
     paket =[]
-    colors =["H","A","C","D"]
+    # colors =["H","A","C","D"]
+    colors = ["\u2663", "\u2665", "\u2666", "\u2660"] 
     numbers =[ 2,3,4,5,6,7,8,9,10,"J","Q","K","As"]
     for color in colors:
         val =2
